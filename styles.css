@@ -354,6 +354,29 @@ main {
     color: var(--primary-blue);
 }
 
+/* Clickable Row Styles */
+.comparison-table tbody tr.clickable-row {
+    cursor: pointer;
+}
+
+.comparison-table tbody tr.clickable-row:hover {
+    background-color: var(--light-blue);
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-table tbody td:first-child a {
+    color: var(--dark-grey);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.comparison-table tbody tr.clickable-row:hover td:first-child a {
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
 @media (max-width: 768px) {
     .comparison-table {
         font-size: 0.8rem;
