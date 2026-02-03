@@ -277,6 +277,33 @@ main {
     line-height: 1.6;
 }
 
+/* Casino Card */
+.casino-card {
+    background-color: var(--light-grey);
+    border-left: 4px solid var(--primary-blue);
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 5px;
+}
+
+.casino-card p {
+    margin: 0.5rem 0;
+    color: var(--dark-grey);
+}
+
+.casino-card strong {
+    color: var(--medium-grey);
+}
+
+.content-section .btn-submit {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 1rem;
+    width: auto;
+    padding: 0.75rem 1.5rem;
+}
+
 /* Contact Form */
 .contact-form {
     background-color: var(--light-grey);
